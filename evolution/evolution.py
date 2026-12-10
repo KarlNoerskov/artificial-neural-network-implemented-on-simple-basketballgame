@@ -27,7 +27,6 @@ class Evolution:
 
         while len(new_population) < 500:
             parent = random.choice(elites)
-            parent = elites[0]
             child = parent.copy()
             child.mutate()
 
